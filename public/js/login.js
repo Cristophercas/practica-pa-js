@@ -1,6 +1,5 @@
 $(document).ready(function () {
 
-
 });
 //__________________________________ Click Boton Login __________________________________________________________
 $("#password").keyup(function (event) {
@@ -72,7 +71,7 @@ function ingresar() {
 					setTimeout(function () { $(location).attr('href', url); }, 1000);
 				} else {
 
-					alert('Datos Incorrectos');
+					alert( data.msj );
 				}
 			}
 

@@ -18,20 +18,22 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Base de datos: `prueba`
+-- Base de datos: `template`
 --
 
 -- --------------------------------------------------------
 
 --
--- Estructura de tabla para la tabla `estudiante`
+-- Estructura de tabla para la tabla `usuarios`
 --
 
-CREATE TABLE `estudiante` (
+CREATE TABLE `usuarios` (
   `id` int(11) NOT NULL,
   `cedula` int(11) NOT NULL,
   `nombre` varchar(25) NOT NULL,
-  `apellido` varchar(25) NOT NULL
+  `apellido` varchar(25) NOT NULL,
+  `password` varchar(25) NOT NULL,
+  `estatus` int(1) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 --
@@ -39,9 +41,9 @@ CREATE TABLE `estudiante` (
 --
 
 --
--- Indices de la tabla `estudiante`
+-- Indices de la tabla `usuarios`
 --
-ALTER TABLE `estudiante`
+ALTER TABLE `usuarios`
   ADD PRIMARY KEY (`id`);
 
 --
@@ -49,12 +51,14 @@ ALTER TABLE `estudiante`
 --
 
 --
--- AUTO_INCREMENT de la tabla `estudiante`
+-- AUTO_INCREMENT de la tabla `usuarios`
 --
-ALTER TABLE `estudiante`
+ALTER TABLE `usuarios`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+
+INSERT INTO `usuarios` (`id`, `cedula`, `nombre`, `apellido`, `password`, `estatus`) VALUES (NULL, '12345678', 'template', 'test', '12345678', '1');

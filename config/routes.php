@@ -19,12 +19,16 @@ return [
     'usuarios' => [
         'vista' => 'usuarios/usuarios.php',
         'menu'  => true,
-        'roles' => ['admin']
+        'roles' => ['*']
+    ],
+     'practica' => [
+        'vista' => 'PracticaJs.php',
+        'menu'  => true,
+        'roles' => ['*']
     ],
     'reportes' => [
         'vista' => 'reportes/reportes.php',
         'menu'  => true,
         'roles' => ['admin', 'supervisor']
     ],
-    
 ];

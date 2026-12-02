@@ -47,6 +47,12 @@
                         <span> Usuarios </span>
                     </a>
                 </li>
+                <li class="<?= (($_GET['action'] ?? '') === 'practica') ? 'active' : '' ?>">
+                    <a href="index.php?action=practica">
+                        <i class="material-icons">people</i>
+                        <span> Personas </span>
+                    </a>
+                </li>
                 <li>
                     <a href="reportes">
                         <i class="material-icons">home</i>

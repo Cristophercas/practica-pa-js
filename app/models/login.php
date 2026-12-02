@@ -20,11 +20,13 @@
 				$conexion = new Conexion();
 				$conex = $conexion->conectar();
 
-				$sql = ("SELECT * FROM estudiante a
-							WHERE a.cedula = :cedula");
+				$sql = ("SELECT * FROM usuarios a
+							WHERE a.cedula = :cedula
+							AND a.password = :password");
 
 				$stmt = $conex->prepare($sql);
 				$stmt->bindparam(":cedula", $this->usuario, PDO::PARAM_STR);
+				$stmt->bindparam(":password", $this->password, PDO::PARAM_STR);
 
 				$x = $stmt->execute();
 
@@ -34,8 +36,8 @@
 
 			} catch ( Exception $e ) {
 				
-				var_dump($e->getMessage());
-				exit();
+				// var_dump($e->getMessage());
+				// exit();
 				$result = array('success' => false, 'error' => 1 );
 			}
 
